@@ -13,3 +13,16 @@ The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498) (
 | 4.4.3  (p. 70)    | There is an apparent contradiction between the statement that my implementation choices have "pre-empted what would be covered in the tokenization/pre-processing stage", and the open question in 4.4.2 (p. 69) "whether morphological analysis should be preceded by tokenization, or whether both activities should be integrated as part of one model". It should be borne in mind that my morphological FST can currently only successfully deal with typographic variation (hyphens, mid-high dots or no spacing) relative to combinations of those proclitics and (monolithic) stems that have been encoded in the lexicon. | 
 | p. 134    |  'illumines'**_)_**.  |
 | p. 135 |  the tools for modern language -> tools for the modern language  | 
+
+`
+@Misc{fransen2019,
+  Author                   = {Theodorus Fransen},  
+  Title                    = {Past, present and future},
+  Subtitle                 = {Computational approaches to mapping historical Irish cognate verb forms},
+  Year                     = {2019},
+  Institution              = {Trinity College Dublin, the University of Dublin},
+  Location                 = {Ireland},
+  Type                     = {Ph.D. thesis},
+  Url                      = {http://hdl.handle.net/2262/89498},
+}
+`
