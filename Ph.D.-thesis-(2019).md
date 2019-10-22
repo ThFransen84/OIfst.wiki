@@ -6,7 +6,7 @@ The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498) (
 (including clarifications) 
 
 | Page/section      | Erratum           | 
-| ------------- |:-------------:| 
+| ------------- |:-------------| 
 | p. 63 | read ~~read~~    |   |
 | p. 64  | unlenited *m* and *n* as ˆM and ˆN, **_respectively_**. |
 | p. 64  footnote 12  | în -> ^ in  |  
