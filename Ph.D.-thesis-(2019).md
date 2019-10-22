@@ -1,5 +1,4 @@
-The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498).
-# [Abstract](https://github.com/ThFransen84/OIfst/blob/master/thesis_abstract.pdf)
+The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498) (a properly displayed [abstract](https://github.com/ThFransen84/OIfst/blob/master/thesis_abstract.pdf) is found in the code repository).   
 
 # Errata 
 (including clarifications) 
