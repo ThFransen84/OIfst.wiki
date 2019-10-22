@@ -14,9 +14,10 @@ The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498) (
 | p. 134    |  'illumines'**_)_**.  |
 | p. 135 |  the tools for modern language -> tools for the modern language  | 
 
+# Cite 
 `
 @Misc{fransen2019,
-  Author                   = {Theodorus Fransen},  
+  Author = {Theodorus Fransen},  
   Title                    = {Past, present and future},
   Subtitle                 = {Computational approaches to mapping historical Irish cognate verb forms},
   Year                     = {2019},
