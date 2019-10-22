@@ -1,4 +1,4 @@
-# Info
+# Download
 
 The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498) (there are character encoding problems on this portal --- please find the abstract in pdf format [here](https://github.com/ThFransen84/OIfst/blob/master/thesis_abstract.pdf)).   
 
