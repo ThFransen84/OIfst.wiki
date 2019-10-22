@@ -1,5 +1,5 @@
 The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498).
-# Errata 
+# [Abstract](https://github.com/ThFransen84/OIfst/blob/master/thesis_abstract.pdf)
 
 # Errata 
 (including clarifications) 
