@@ -1,5 +1,6 @@
 The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498).
-# Errata (including clarifications). 
+# Errata 
+(including clarifications). 
 
 | Page/section      | Erratum           | 
 | ------------- |:-------------:| 
