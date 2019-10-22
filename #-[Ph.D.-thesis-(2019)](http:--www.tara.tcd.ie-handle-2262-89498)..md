@@ -1,4 +1,4 @@
-# [Ph.D. thesis (2019)](http://www.tara.tcd.ie/handle/2262/89498).
+
 Errata (including clarifications). 
 
 | Page/section      | Erratum           | 
