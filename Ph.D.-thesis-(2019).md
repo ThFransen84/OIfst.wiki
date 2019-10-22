@@ -16,7 +16,7 @@ The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498) (
 
 # Cite
 ||
-|:-------------:|
+|:-------------|
 @Misc{fransen2019,
   Author = {Theodorus Fransen},  
   Title                    = {Past, present and future},
