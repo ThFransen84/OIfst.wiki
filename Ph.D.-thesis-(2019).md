@@ -18,7 +18,7 @@ The Ph.D. thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498) (
 
 # Cite
 ### APA
-Fransen, Theodorus (2019). _Past, present and future: Computational approaches to mapping historical Irish cognate verb forms_ (Doctoral dissertation, Trinity College Dublin, the University of Dublin). http://hdl.handle.net/2262/89498.
+Fransen, Theodorus (2019). _Past, present and future: Computational approaches to mapping historical Irish cognate verb forms_ (Doctoral dissertation, Trinity College Dublin, the University of Dublin).
 
 ### BibTeX
 ||
