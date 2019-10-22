@@ -1,5 +1,5 @@
-Welcome to the OIfst wiki!
-Errata (including clarifications), Ph.D. thesis (2019). The thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498).
+# [Ph.D. thesis (2019)](http://www.tara.tcd.ie/handle/2262/89498).
+Errata (including clarifications). 
 
 | Page/section      | Erratum           | 
 | ------------- |:-------------:| 
