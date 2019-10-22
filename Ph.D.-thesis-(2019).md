@@ -1,5 +1,5 @@
 # Download
-The thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498). There are character encoding problems on this portal --- please find the abstract in pdf format [here](https://github.com/ThFransen84/OIfst/blob/master/thesis_abstract.pdf). Chapter 4 (pp. 55–104) in the thesis describes the implementation in great detail.
+An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498). There are character encoding problems on this portal --- please find the abstract in pdf format [here](https://github.com/ThFransen84/OIfst/blob/master/thesis_abstract.pdf). Chapter 4 (pp. 55–104) in the thesis describes the implementation in great detail.
 
 # Errata 
 (including clarifications) 
