@@ -12,11 +12,11 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | p. 65  | by by-passed -> be by-passed  |  
 | p. 65 | LEXICON A)  -> (LEXICON X) |  
 | 4.4.3, p. 70 (clarification)    | There is an apparent contradiction between the statement that my implementation choices have "pre-empted what would be covered in the tokenization/pre-processing stage", and the open question in 4.4.2 (p. 69) "whether morphological analysis should be preceded by tokenization, or whether both activities should be integrated as part of one model". It should be borne in mind that my morphological FST can currently only successfully deal with typographic variation (hyphens, mid-high dots or no spacing) relative to combinations of those proclitics and (monolithic) stems that have been encoded in the lexicon. | 
-| p. 134    |  'illumines'**_)_**.  |
+| p. 134    |  'illumines'**)**.  |
 | p. 135  |  the tools for modern language -> tools for the modern language  | 
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
 | Bibliography, p. 142|  McCone, Kim. 2005: 'middle irish' in the title should have capitals, and 'Department of Old and Middle Irish' (publisher) is missing.   | 
-| Appendix A, A.1.1.6, p. 151 |  cf. **_(_** section A.1.1.1)  |
+| Appendix A, A.1.1.6, p. 151 |  cf. **(**section A.1.1.1)  |
 
 # Cite
 ### APA
