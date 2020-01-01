@@ -8,8 +8,9 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | ------------- |:-------------| 
 | p. 62 | I do not **systematically** include |   |
 | p. 63 | read ~~read~~    |   |
-| p. 64  | unlenited *m* and *n* as ˆM and ˆN, **respectively**. |
-| p. 64  footnote 12  | în -> ^ in  |  
+| 4.3.4, p. 64  | creating new mappings as part of a subsequent transducer **by means of an operation known as composition**. |
+| 4.3.4, p. 64  | unlenited *m* and *n* as ˆM and ˆN, **respectively**. |
+| footnote 12, p. 64 | în -> ^ in  |  
 | p. 65  | by by-passed -> be by-passed  |  
 | p. 65 | LEXICON A)  -> (LEXICON X) |  
 | 4.4.3, p. 70 (clarification)    | There is an apparent contradiction between the statement that my implementation choices have "pre-empted what would be covered in the tokenization/pre-processing stage", and the open question in 4.4.2 (p. 69) "whether morphological analysis should be preceded by tokenization, or whether both activities should be integrated as part of one model". It should be borne in mind that my morphological FST can currently only successfully deal with typographic variation (hyphens, mid-high dots or no spacing) relative to combinations of those proclitics and (monolithic) stems that have been encoded in the lexicon. | 
