@@ -35,5 +35,5 @@ Fransen, Theodorus (2019). _Past, present and future: Computational approaches t
   Author = {Theodorus Fransen},  
   Title  = {Past, present and future: Computational approaches to mapping historical {Irish} cognate verb forms},
   Year   = {2019},
- School  = {Trinity College Dublin, the University of Dublin},
+ School  = {Trinity College Dublin, The University of Dublin},
 }
