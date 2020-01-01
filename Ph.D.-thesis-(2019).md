@@ -6,6 +6,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 
 | Page/section      | Erratum           | 
 | ------------- |:-------------| 
+| p. 62 | I do not **systematically** include |   |
 | p. 63 | read ~~read~~    |   |
 | p. 64  | unlenited *m* and *n* as ˆM and ˆN, **respectively**. |
 | p. 64  footnote 12  | în -> ^ in  |  
