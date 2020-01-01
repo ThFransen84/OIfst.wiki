@@ -15,12 +15,12 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | p. 134    |  'illumines'**)**.  |
 | p. 135  |  the tools for modern language -> tools for the modern language  | 
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
-| Bibliography, p. 142|  McCone, Kim. 2005: 'middle irish' in the title should have capitals, and 'Department of Old and Middle Irish' (publisher) is missing.   | 
+| Bibliography, p. 142|  McCone, Kim. 2005: 'middle irish' in the book title should have capitals, and 'Department of Old and Middle Irish' (publisher) is missing.   | 
 | Appendix A, A.1.1.6, p. 151 |   ~~,~~ <b>(</b>cf. section A.1.1.1) |
 
 # Cite
 ### APA
-Fransen, Theodorus (2019). _Past, present and future: Computational approaches to mapping historical Irish cognate verb forms_ (Doctoral dissertation, Trinity College Dublin, the University of Dublin).
+Fransen, Theodorus (2019). _Past, present and future: Computational approaches to mapping historical Irish cognate verb forms_ (Doctoral dissertation, Trinity College Dublin, The University of Dublin).
 
 ### BibTeX
 ||
