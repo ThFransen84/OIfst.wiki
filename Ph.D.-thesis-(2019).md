@@ -4,7 +4,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 # Errata 
 (including clarifications) 
 
-| Page/section      | Erratum           | 
+| Section/page      | Erratum           | 
 | ------------- |:-------------| 
 | p. 62 | I do not **systematically** include |   |
 | p. 63 | read ~~read~~    |   |
