@@ -7,7 +7,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | Page/section      | Erratum           | 
 | ------------- |:-------------| 
 | p. 63 | read ~~read~~    |   |
-| p. 64  | unlenited *m* and *n* as ˆM and ˆN, **_respectively_**. |
+| p. 64  | unlenited *m* and *n* as ˆM and ˆN, **respectively**. |
 | p. 64  footnote 12  | în -> ^ in  |  
 | p. 65  | by by-passed -> be by-passed  |  
 | p. 65 | LEXICON A)  -> (LEXICON X) |  
@@ -15,7 +15,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | p. 134    |  'illumines'**)**.  |
 | p. 135  |  the tools for modern language -> tools for the modern language  | 
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
-| Bibliography, p. 142|  McCone, Kim. 2005: 'middle irish' in the book title should have capitals, and 'Department of Old and Middle Irish' (publisher) is missing.   | 
+| Bibliography, p. 142|  McCone, Kim. 2005: middle irish -> Middle Irish. Publisher missing: Department of Old and Middle Irish | 
 | Appendix A, A.1.1.6, p. 151 |   ~~,~~ <b>(</b>cf. section A.1.1.1) |
 
 # Cite
