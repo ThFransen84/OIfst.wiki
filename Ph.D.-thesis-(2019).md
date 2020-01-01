@@ -16,10 +16,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | p. 135  |  the tools for modern language -> tools for the modern language  | 
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
 | Bibliography, p. 142|  McCone, Kim. 2005: 'middle irish' in the title should have capitals, and 'Department of Old and Middle Irish' (publisher) is missing.   | 
-| Appendix A, A.1.1.6, p. 151 |   ~~,~~ **(** cf. section A.1.1.1)  ```diff
-+ this text is highlighted in green
-- this text is highlighted in red
-```|
+| Appendix A, A.1.1.6, p. 151 |   <span style="color:red">~~,~~</span> **(** cf. section A.1.1.1) |
 
 # Cite
 ### APA
