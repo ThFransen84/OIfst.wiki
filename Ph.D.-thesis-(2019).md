@@ -24,7 +24,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
 | Bibliography, p. 142|  McCone, Kim. 2005: middle irish -> Middle Irish. Publisher missing: Department of Old and Middle Irish | 
 | Appendix A, A.1.1.6, p. 151 |   ~~,~~ <b>(</b>cf. section A.1.1.1) |
-| Appendix C, C.3.1.3, p. 219 | mut.script -> mutation.script (code line 3) |
+| Appendix C, C.3.1.3, p. 219 | under code line 3: mut.script -> mutation.script |
 
 # Cite
 ### APA
