@@ -15,6 +15,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | p. 65 | LEXICON A)  -> (LEXICON X) |  
 | 4.4.3, p. 70 (clarification)    | There is an apparent contradiction between the statement that my implementation choices have "pre-empted what would be covered in the tokenization/pre-processing stage", and the open question in 4.4.2 (p. 69) "whether morphological analysis should be preceded by tokenization, or whether both activities should be integrated as part of one model". It should be borne in mind that my morphological FST can currently only successfully deal with typographic variation (hyphens, mid-high dots or no spacing) relative to combinations of those proclitics and (monolithic) stems that have been encoded in the lexicon. | 
 | p. 74 | One <strike>(</strike>or more<strike>)</strike> monolithic stems |   |
+| p. 97 | mut.script -> mutation.script  |
 | 6.4.3, p. 131 |  can be linked **to** its lemma.  |
 | 6.5, p. 134 |  'illumines'**)**.  | 
 | 6.5, p. 134 |  Old and Modern **Irish**  |
@@ -23,6 +24,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
 | Bibliography, p. 142|  McCone, Kim. 2005: middle irish -> Middle Irish. Publisher missing: Department of Old and Middle Irish | 
 | Appendix A, A.1.1.6, p. 151 |   ~~,~~ <b>(</b>cf. section A.1.1.1) |
+| Appendix C, C.3.1.3, p. 219 | mut.script -> mutation.script (code line 3) |
 
 # Cite
 ### APA
