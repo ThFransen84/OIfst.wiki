@@ -6,7 +6,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 
 | Section/page      | Erratum           | 
 | ------------- |:-------------| 
-| 1.2, p. 5 | consonant <strike>(</strike>clusters<strike>)</strike> |  
+| 1.2, p. 5 | <strike>consonant (clusters)</strike> consonantal digraphs |  
 | p. 62 | I do not **systematically** include |   
 | p. 63 | read ~~read~~ |  
 | 4.3.4, p. 64  | creating new mappings as part of a subsequent transducer **by means of an operation known as composition**. |
@@ -25,7 +25,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | 6.5, p. 135 |  the tools for modern language -> tools for the modern language  | 
 | p. 136 |  dealing with non-standard ~~language~~ texts,  | 
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 appears under 'K' but should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
-| Bibliography, p. 142|  McCone, Kim. 2005: middle irish -> Middle Irish. Publisher missing: Department of Old and Middle Irish | 
+| Bibliography, p. 142|  McCone, Kim. 2005: <strike>m</strike>Middle <strike>i</strike>Irish -> Middle Irish. Publisher missing: Department of Old and Middle Irish | 
 | Appendix A, A.1.1.6, p. 151 |   ~~,~~ <b>(</b>cf. section A.1.1.1) |
 | Appendix C, C.3.1.3, p. 219 | under code line 3: mut.script -> mutation.script |
 
