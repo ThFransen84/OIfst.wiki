@@ -25,7 +25,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 | 6.5, p. 135 |  the tools for modern language -> tools for the modern language  | 
 | p. 136 |  dealing with non-standard ~~language~~ texts,  | 
 | Bibliography, p. 141|  Kyle P. Johnson, et al. 2014–2017 appears under 'K' but should appear under 'J', after Johnson, Charles Douglas. 1972.  | 
-| Bibliography, p. 142|  McCone, Kim. 2005. **A first Old Irish grammar and reader: Including an introduction to <strike>m</strike><b>M</b>iddle <strike>i</strike><b>I</b>rish (Maynooth Medieval Irish Texts 3). Maynooth: <b>Department of Old and Middle Irish</b> | 
+| Bibliography, p. 142|  McCone, Kim. 2005. *A first Old Irish grammar and reader: Including an introduction to <strike>m</strike><b>M</b>iddle <strike>i</strike><b>I</b>rish* (Maynooth Medieval Irish Texts 3). Maynooth: <b>Department of Old and Middle Irish</b> | 
 | Appendix A, A.1.1.6, p. 151 |   ~~,~~ <b>(</b>cf. section A.1.1.1) |
 | Appendix C, C.3.1.3, p. 219 | under code line 3: mut.script -> mutation.script |
 
