@@ -6,7 +6,7 @@ An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/hand
 
 | Section/page      | Erratum           | 
 | ------------- |:-------------| 
-| p. 62 | I do not **systematically** include |   |
+| p. 62 | I do not **systematically** include |   
 | p. 63 | read ~~read~~    |   |
 | 4.3.4, p. 64  | creating new mappings as part of a subsequent transducer **by means of an operation known as composition**. |
 | 4.3.4, p. 64  | unlenited *m* and *n* as ˆM and ˆN, **respectively**. |
