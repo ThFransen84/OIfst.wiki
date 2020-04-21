@@ -1,3 +1,5 @@
+For the code accompanying my Ph.D. thesis, click [here](https://github.com/ThFransen84/OIfst).
+
 # Download
 An electronic copy of the thesis is available [here](http://www.tara.tcd.ie/handle/2262/89498). There are character encoding problems on this portal—please find the abstract in pdf format [here](https://github.com/ThFransen84/OIfst/blob/master/thesis_abstract.pdf). Chapter 4 (pp. 55–104) in the thesis describes the FST implementation in great detail.
 
